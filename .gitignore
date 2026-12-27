@@ -1,0 +1,18 @@
+# Python environments & caches
+.venv/
+__pycache__/
+*.pyc
+
+# RTL simulation waveforms & build artifacts
+*.vcd
+*.fst
+*.vvp
+sim/build/
+sim/obj_dir/
+
+# Xilinx / AMD Vivado & Vitis artifacts
+fpga/vivado_proj/
+*.jou
+*.log
+*.str
+.Xil/
